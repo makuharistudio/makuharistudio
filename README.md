@@ -1,14 +1,35 @@
-I love learning about data and technology.
 
-My current specialties are Excel, Power BI, and SQL.
+### 📊 GitHub Analytics
 
-You can find my latest project work and blog posts across these technologies here:
+<div align="center">
+  <!-- Full-width Contribution Graph -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=makuharistudio&theme=nord_bright" alt="Profile Details" width="100%" />
+</div>
 
-# My GitHub stats
+<br>
 
-![Area chart of commits](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=makuharistudio&theme=nord_bright)
-![Top Languages by Repo](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=makuharistudio&theme=nord_bright) ![Top Languages by commit](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=makuharistudio&theme=nord_bright)
-![GitHub stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=makuharistudio&theme=nord_bright) ![GitHub commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vn7n24fzkq&theme=nord_bright&utcOffset=8)
+<!-- 2x2 Grid for the remaining stat cards -->
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://vercel.app" alt="GitHub Stats" />
+    </td>
+    <td>
+      <img src="https://vercel.app" alt="Productive Time" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://vercel.app" alt="Top Languages by Repo" />
+    </td>
+    <td>
+      <img src="https://vercel.app" alt="Top Languages by Commit" />
+    </td>
+  </tr>
+</table>
 
-### Panels from:
-* **[https://dev.to/anuraghazra/dynamically-generated-github-stats-for-your-profile-readme-o4g](https://dev.to/anuraghazra/dynamically-generated-github-stats-for-your-profile-readme-o4g)**
+<br>
+
+<div align="center">
+  <sub>Stats dynamically generated via <a href="https://github.com">github-profile-summary-cards</a></sub>
+</div>
