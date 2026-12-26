@@ -4,8 +4,6 @@ My current specialties are Excel, Power BI, and SQL.
 
 You can find my latest project work and blog posts across these technologies here:
 
-## [https://makuharistudio.github.io](https://makuharistudio.github.io)
-
 # My GitHub stats
 
 ![Area chart of commits](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=makuharistudio&theme=nord_bright)
